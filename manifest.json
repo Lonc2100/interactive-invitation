@@ -1,0 +1,10 @@
+{
+  "name": "interactive-invitation",
+  "version": "0.1.0",
+  "owner": "Lonc2100",
+  "repository": "https://github.com/Lonc2100/interactive-invitation",
+  "updated_at": "2026-11-27",
+  "status": "public-release",
+  "maturity_tier": "release",
+  "release_gates": ["clean-install", "project-roundtrip", "independent-static-preview", "distribution-rights"]
+}

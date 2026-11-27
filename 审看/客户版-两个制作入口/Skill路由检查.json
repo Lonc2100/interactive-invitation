@@ -1,0 +1,113 @@
+{
+  "ok": true,
+  "threshold": 0.34,
+  "description_concepts": [
+    "authoring",
+    "invitation",
+    "materials"
+  ],
+  "missing_description_concepts": [],
+  "summary": {
+    "total": 7,
+    "passed": 7,
+    "false_positive": 0,
+    "false_negative": 0,
+    "pass_rate": 1.0
+  },
+  "failures": [],
+  "results": {
+    "should_trigger": [
+      {
+        "prompt": "把这组照片做成互动邀请函",
+        "family": "default",
+        "expected_trigger": true,
+        "predicted_trigger": true,
+        "passed": true,
+        "score": 1.0,
+        "matched_concepts": [
+          "authoring",
+          "invitation",
+          "materials"
+        ],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "用《再出发一次》模板换图改字",
+        "family": "default",
+        "expected_trigger": true,
+        "predicted_trigger": true,
+        "passed": true,
+        "score": 0.667,
+        "matched_concepts": [
+          "authoring",
+          "invitation"
+        ],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "把互动邀请函的工程包导出成网页",
+        "family": "default",
+        "expected_trigger": true,
+        "predicted_trigger": true,
+        "passed": true,
+        "score": 1.0,
+        "matched_concepts": [
+          "authoring",
+          "invitation",
+          "materials"
+        ],
+        "negative_pattern": null
+      }
+    ],
+    "should_not_trigger": [
+      {
+        "prompt": "打开这张照片看看",
+        "family": "default",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.333,
+        "matched_concepts": [
+          "materials"
+        ],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "写一则聚会通知",
+        "family": "default",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.0,
+        "matched_concepts": [],
+        "negative_pattern": null
+      }
+    ],
+    "near_neighbor": [
+      {
+        "prompt": "生成传统纸质请柬的文字",
+        "family": "default",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.333,
+        "matched_concepts": [
+          "materials"
+        ],
+        "negative_pattern": null
+      },
+      {
+        "prompt": "制作一张旅行手账封面",
+        "family": "default",
+        "expected_trigger": false,
+        "predicted_trigger": false,
+        "passed": true,
+        "score": 0.333,
+        "matched_concepts": [
+          "authoring"
+        ],
+        "negative_pattern": null
+      }
+    ]
+  }
+}

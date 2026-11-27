@@ -1,0 +1,21 @@
+@media (hover: hover) and (pointer: fine) {
+  :root {
+    --paper-default: url("./hand.png") 13 2, auto;
+    --paper-point: url("./point.png") 13 2, pointer;
+    --paper-grab: url("./point.png") 13 2, grab;
+    --paper-grip: url("./grip.png") 13 2, grabbing;
+    cursor: var(--paper-default);
+  }
+
+  button:not(:disabled):not([aria-disabled="true"]), a[href], [role="button"] {
+    cursor: var(--paper-point) !important;
+  }
+
+  :is(.ribbon-hanger,.draw-control,.ticket-tear-grip,.film-tab,.pack-cord-knob,.crank,.hit):not(:disabled):not([aria-disabled="true"]) {
+    cursor: var(--paper-grab) !important;
+  }
+
+  :is(button:active,.held .hit,.tug .hit,.is-gripped,.is-gripped *,[data-gripping],[data-grabbed],[data-grabbed] .ticket-tear-grip,[data-pulling] .film-tab):not(:disabled) {
+    cursor: var(--paper-grip) !important;
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "positive_concepts": {
+    "invitation": ["互动邀请函", "六幕手账模板", "再出发一次"],
+    "authoring": ["制作", "换图", "改字", "导出", "导入", "做成"],
+    "materials": ["文字", "照片", "工程包"]
+  },
+  "description_required_concepts": ["invitation", "authoring", "materials"],
+  "should_trigger": ["把这组照片做成互动邀请函", "用《再出发一次》模板换图改字", "把互动邀请函的工程包导出成网页"],
+  "should_not_trigger": ["打开这张照片看看", "写一则聚会通知"],
+  "near_neighbor": ["生成传统纸质请柬的文字", "制作一张旅行手账封面"]
+}

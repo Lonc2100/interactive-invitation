@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="../cursors/paper.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>邀请函 · 航程</title>
+  <link rel="stylesheet" href="paper.css">
+<link rel="stylesheet" href="../handwriting/type.css"></head>
+<body>
+  <main class="table" aria-label="旅行航程">
+    <div class="stage" id="stage" data-phase="ready">
+      <canvas id="world" aria-hidden="true"></canvas>
+      <button id="launch" class="launch" type="button" aria-label="点小飞机出发"></button>
+      <img class="sea-note" src="sea-note.webp" alt="Glad we went." draggable="false">
+      <button id="replay" class="replay" type="button" aria-label="再飞一次" hidden><span aria-hidden="true"></span></button>
+      <p class="sr-only" id="flight-status" role="status" aria-live="polite"></p>
+    </div>
+  </main>
+  <script src="flight.js"></script>
+</body>
+</html>

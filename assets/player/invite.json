@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "templateVersion": "six-scenes-1",
+  "id": "spring-hangzhou",
+  "themePreset": "invitation",
+  "modules": [
+    { "id": "cover_letter", "enabled": true },
+    { "id": "tickets", "enabled": true },
+    { "id": "travel_map", "enabled": true },
+    { "id": "film", "enabled": true },
+    { "id": "rain_journal", "enabled": true },
+    { "id": "gift_reveal", "enabled": true },
+    { "id": "card_pack", "enabled": true }
+  ],
+  "title": "杭州春日见面",
+  "to": "小俞",
+  "from": "林岚",
+  "date": "2027-03-21",
+  "time": "15:30",
+  "timeZone": "Asia/Shanghai",
+  "place": "杭州 · 柳岸茶亭",
+  "message": "小俞，三月的风把柳岸吹绿了。周日下午来喝茶吧。我们沿着湖走，看到喜欢的光就停一下。",
+  "cover": ["Meet me", "by the", "water."],
+  "bookingQuestion": "一起去柳岸吗？",
+  "ticketTitle": "春日同行票",
+  "route": {
+    "mapMode": "china",
+    "stops": [
+      { "city": "上海", "caption": "外滩见，带一张空白相纸", "photo": { "file": "media/shanghai.webp" } },
+      { "city": "杭州", "caption": "到湖边喝茶呀", "photo": { "file": "media/lantern.webp" } },
+      { "city": "重庆", "caption": "一起去看山城亮灯", "photo": { "file": "media/chongqing.webp" } }
+    ],
+    "alternate": {
+      "mapMode": "world",
+      "stops": [
+        { "city": "上海", "caption": "从外滩出发吧", "photo": { "file": "media/shanghai.webp" } },
+        { "city": "东京", "caption": "在东京塔下碰面", "photo": { "file": "media/tokyo.webp" } },
+        { "city": "巴黎", "caption": "傍晚去塞纳河边散步", "photo": { "file": "media/paris.webp" } }
+      ]
+    }
+  },
+  "hanging": [
+    { "file": "media/friends.webp", "label": "春水上的小船", "position": "52% 54%" },
+    { "file": "media/alley.webp", "label": "绿荫里的旧街灯" },
+    { "file": "media/garden.webp", "label": "春日玉兰", "position": "50% 37%" },
+    { "file": "media/train.webp", "label": "停在站台的列车", "position": "68% 55%" },
+    { "file": "media/lantern.webp", "label": "西湖的落日和亭子", "position": "55% 48%" }
+  ],
+  "letterPhoto": { "file": "media/garden.webp", "label": "玉兰邮票" },
+  "ticketPhotos": [
+    { "file": "media/lake.webp", "label": "西湖晨雾", "position": "64% 50%" },
+    { "file": "media/lantern.webp", "label": "西湖落日", "position": "64% 50%" }
+  ],
+  "film": [
+    { "file": "media/friends.webp", "label": "西湖上划过的小船", "caption": "By the lake", "position": "50% 54%" },
+    { "file": "media/tea.webp", "label": "木桌上的两杯茶", "caption": "Two cups", "position": "50% 73%" },
+    { "file": "media/alley.webp", "label": "绿荫里的旧街灯", "caption": "The old lamp" },
+    { "file": "media/rain.webp", "label": "西湖倒影", "caption": "Lake reflections" }
+  ],
+  "journal": {
+    "title": "柳岸两页",
+    "entry": "Walk slowly. Stay for tea.",
+    "note": "如果下雨，我们就慢慢等晴。",
+    "photos": [
+      { "file": "media/garden.webp", "label": "玉兰树下", "caption": "Before tea", "position": "49% 32%" },
+      { "file": "media/lantern.webp", "label": "日落时的西湖亭影", "caption": "At sunset", "position": "57% 49%" }
+    ]
+  },
+  "party": {
+    "message": "我到了，窗边有两个位置。给你留一杯热茶。",
+    "toast": ["为这个下午", "也为下一次见面。"],
+    "gift": {
+      "photo": { "file": "media/gift-box.webp", "label": "系着金色丝带的礼盒" },
+      "clue": "到茶亭后，问我拿桌下的礼盒。"
+    }
+  },
+  "packCount": 6,
+  "packs": [
+    { "name": "小俞", "color": "#f19dbc", "photos": [{ "file": "media/friends.webp", "position": "32% 50%" }, { "file": "media/lake.webp" }, { "file": "media/tea.webp" }] },
+    { "name": "林岚", "color": "#f7cc54", "photos": [{ "file": "media/train.webp" }, { "file": "media/garden.webp" }, { "file": "media/alley.webp" }] },
+    { "name": "白芷", "color": "#a5d7bb", "photos": [{ "file": "media/rain.webp" }, { "file": "media/bike.webp" }, { "file": "media/tea.webp" }] },
+    { "name": "阿澄", "color": "#a5caef", "photos": [{ "file": "media/lantern.webp" }, { "file": "media/bridge.webp" }, { "file": "media/friends.webp", "position": "76% 48%" }] },
+    { "name": "柚子", "color": "#ceb4e9", "photos": [{ "file": "media/garden.webp" }, { "file": "media/bike.webp" }, { "file": "media/picnic.webp" }] },
+    { "name": "留给明天", "color": "#f8b195", "photos": [{ "file": "media/picnic.webp" }, { "file": "media/rain.webp" }, { "file": "media/bridge.webp" }] }
+  ]
+}
